@@ -9,6 +9,7 @@ namespace SportClub
             InitializeComponent();
         }
 
+        // Проверка логина и пароля 
         private void BtnLogin_Click(object sender, RoutedEventArgs e)
         {
             string login = txtLogin.Text;

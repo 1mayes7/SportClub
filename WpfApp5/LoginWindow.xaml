@@ -6,7 +6,7 @@
         Width="400"
         WindowStartupLocation="CenterScreen"
         ResizeMode="NoResize">
-
+    
     <Grid Background="#2D2D30">
         <StackPanel VerticalAlignment="Center" Margin="30">
 

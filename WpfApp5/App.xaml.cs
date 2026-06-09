@@ -4,9 +4,8 @@ using System.Windows;
 
 namespace WpfApp5
 {
-    /// <summary>
-    /// Interaction logic for App.xaml
-    /// </summary>
+    
+    // App.xaml.cs - точка входа приложения
     public partial class App : Application
     {
     }
